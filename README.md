@@ -13,7 +13,7 @@ BANANA: Bcl-2 Activity and Numerical Analysis using Neural Architectures — An 
 
 ## Overview
 
-**BANANA** (**B**cl-2 **A**ctivity and **N**umerical **A**nalysis using **N**eural **A**rchitectures) is a reproducible, end-to-end cheminformatics and computational drug discovery framework built to predict equilibrium inhibition potency ($\text{p}K_i$) against the anti-apoptotic protein **Bcl-2 (`CHEMBL4860`)**. 
+**BANANA** (**B**cl-2 **A**ctivity and **N**umerical **A**nalysis using **N**eural **A**rchitectures) is a reproducible, end-to-end cheminformatics and computational drug discovery framework built to predict equilibrium inhibition potency ($\text{p}K_i$) against the anti-apoptotic protein **Bcl-2 (`B-cell lymphoma-2`)**. 
 
 Rather than relying on a single molecular representation or an uncalibrated black-box network, BANANA unifies **three complementary molecular modalities** inside a leak-free, two-level stacked consensus architecture:
 1. **Physicochemical & Topological Space:** Collinearity-pruned ($\vert{}r\vert{} \le 0.90$) RDKit 2D molecular descriptors.
