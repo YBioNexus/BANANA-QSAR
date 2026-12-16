@@ -7,7 +7,7 @@ BANANA: Bcl-2 Activity and Numerical Analysis using Neural Architectures — An 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![PyTorch Geometric](https://img.shields.io/badge/PyG-Graph%20Neural%20Networks-ee4c2c.svg)](https://pytorch-geometric.readthedocs.io/)
 [![RDKit](https://img.shields.io/badge/RDKit-Cheminformatics-green.svg)](https://www.rdkit.org/)
-[![OECD Compliant](https://img.shields.io/badge/QSAR-OECD%20%26%20Validated-brightgreen.svg)]()
+[![OECD Compliant](https://img.shields.io/badge/QSAR-OECD%20%26%20Principles%20Validated-brightgreen.svg)]()
 
 ---
 
