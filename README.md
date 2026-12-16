@@ -113,7 +113,7 @@ python Scripts/train_qsar.py
 
 ---
 
-## Benchmark Summary (Bcl-2 `CHEMBL4860`, Scaffold Split)
+## Benchmark Summary (Bcl-2, Scaffold Split)
 
 Evaluated on $N = 1,066$ curated human Bcl-2 inhibitors ($853$ training / $213$ external scaffold-split test compounds; $\text{p}K_i$ range $3.27\text{–}11.70$):
 
