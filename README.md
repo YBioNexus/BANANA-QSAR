@@ -1,6 +1,3 @@
-Here is the complete, unified `README.md` combining your customized header and overview with the full installation, quickstart usage, benchmark summary, XAI details, and license sections. I also removed the duplicate bold subtitle line at the top and closed the `Repository Structure` code block cleanly so it renders properly on GitHub:
-
-```markdown
 # BANANA-QSAR
 
 **BANANA: Bcl-2 Activity and Numerical Analysis using Neural Architectures** — *An XAI-Integrated Hybrid Machine Learning and Deep Learning (ML/DL) Multi-Modal QSAR Framework for Bcl-2 Inhibitor Potency Prediction*
