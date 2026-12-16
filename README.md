@@ -42,8 +42,6 @@ BANANA-QSAR/
 ├── requirements.txt
 ├── .gitignore
 └── Scripts/
-    ├── qsar_core.py                   # Chemical curation, descriptors, GNNs, Dual AD, conformal & OECD metrics
-    ├── train_qsar.py                  # Full training, Optuna HPO, MLR vs. ML/GNN benchmarking & model export
     ├── Banana_Evaluate.py             # Locked-artifact external validation & blind virtual screening engine
     ├── banana_multimodal_bundle.pkl   # Pre-trained tabular models, scaler, MLR equation, AD & conformal bundle
     └── banana_gnn_models.pt           # Pre-trained PyTorch Geometric weights (MPNN, GATv2, GraphTransformer)
