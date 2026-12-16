@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+rdkit
+torch
+torch_geometric
+shap
+optuna
+matplotlib
+joblib
