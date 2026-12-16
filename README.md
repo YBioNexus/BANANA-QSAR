@@ -45,6 +45,7 @@ BANANA-QSAR/
     ├── Banana_Evaluate.py             # Locked-artifact external validation & blind virtual screening engine
     ├── banana_multimodal_bundle.pkl   # Pre-trained tabular models, scaler, MLR equation, AD & conformal bundle
     └── banana_gnn_models.pt           # Pre-trained PyTorch Geometric weights (MPNN, GATv2, GraphTransformer)
+    ├── Smiles_Test.csv
 
 ```
 
