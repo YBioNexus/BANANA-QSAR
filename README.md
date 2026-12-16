@@ -65,8 +65,8 @@ cd BANANA-QSAR
 ### 2. Create Conda Environment & Install Dependencies
 
 ```bash
-conda create -n qsar_xai python=3.11 -y
-conda activate qsar_xai
+conda create -n banana-qsar python=3.11 -y
+conda activate banana-qsar
 pip install -r requirements.txt
 
 ```
