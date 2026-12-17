@@ -56,8 +56,7 @@ BANANA-QSAR/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/YBioNexus/BANANA-QSAR.git](https://github.com/YBioNexus/BANANA-QSAR.git)
-cd BANANA-QSAR
+git clone https://github.com/YBioNexus/BANANA-QSAR.git
 
 ```
 
